@@ -1,0 +1,50 @@
+.header {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-large;
+    font-weight: bold;
+    padding: 10px;
+}
+.special_courses {
+    background-color: brown;
+    color: white;
+    width: 45%;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10%;
+}
+.special_courses>ul>li {
+    text-align: left;
+}
+.container {
+    display: flex;
+    padding: 5%;
+}
+.academic_awards {
+    background-color: brown;
+    color: white;
+    width: 45%;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 2.5%;
+}
+.activities {
+    background-color: brown;
+    color: white;
+    width: 45%;
+    padding: 10px;
+    margin-left: 2.5%;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 2.5%;
+}
+.certificates {
+    background-color: brown;
+    color: white;
+    width: 45%;
+    padding: 10px;
+    margin-left: 2.5%;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 2.5%;
+}
